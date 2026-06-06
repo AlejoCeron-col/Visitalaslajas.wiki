@@ -1,4 +1,4 @@
-```markdown
+
 ## Contenido
 
 ### Inicio
@@ -21,4 +21,3 @@
 
 ### Troubleshooting
 - [Problemas Comunes](Problemas-Comunes)
-```
