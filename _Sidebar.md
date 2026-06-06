@@ -6,7 +6,6 @@
 
 ### Guías
 - [Inicio Rápido](Inicio-Rápido)
-- [Instalación](Instalación-de-Dependencias)
 
 ### Desarrollo
 - [Arquitectura](Arquitectura-del-Sistema)
