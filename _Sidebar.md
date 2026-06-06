@@ -16,8 +16,5 @@
 - [CI/CD](CI-CD-Pipeline)
 - [Docker](Docker-y-Docker-Compose)
 
-### Testing
-- [Pruebas](Pruebas-Unitarias)
-
 ### Troubleshooting
 - [Problemas Comunes](Problemas-Comunes)
