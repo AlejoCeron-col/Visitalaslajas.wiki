@@ -13,4 +13,3 @@
 
 ### DevOps
 - [CI/CD](CI-CD-Pipeline)
-- [Docker](Docker-y-Docker-Compose)
